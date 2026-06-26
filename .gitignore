@@ -1,0 +1,52 @@
+# ===== Binários e executáveis =====
+*.exe
+*.out
+*.app
+*.bin
+ 
+# ===== Arquivos objeto e de compilação =====
+*.o
+*.obj
+*.elf
+*.gch
+*.pch
+ 
+# ===== Bibliotecas =====
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+ 
+# ===== Arquivos de debug =====
+*.dSYM/
+*.su
+*.idb
+*.pdb
+ 
+# ===== VS Code =====
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+ 
+# ===== Sistema Windows =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+ 
+# ===== Arquivos temporários =====
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+ 
+# ===== Outros =====
+*.exp
+*.ilk
+*.map
