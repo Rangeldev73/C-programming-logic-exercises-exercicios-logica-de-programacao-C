@@ -1,7 +1,7 @@
 # C Programming Logic Exercises 🇬🇧 | Exercícios de Lógica de Programação em C 🇧🇷
 
 > 1st Semester — Computer Science, UFT
-> 1º Período — Ciências da Computação, UFT
+> 1º Período — Ciências da Computação, UFT 
 
 ---
 
